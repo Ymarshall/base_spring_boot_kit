@@ -1,0 +1,7 @@
+# <type>(<scope>): <description courte à l'impératif, sans point final>
+#
+# Pourquoi ce changement (pas juste le "quoi") :
+#
+#
+# Refs: #
+# type: feat | fix | refactor | test | docs | chore | perf | style | build | ci

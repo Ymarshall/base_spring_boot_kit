@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/referenceapp}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  security:
+    user:
+      name: ${APP_USER:user}
+      password: ${APP_PASSWORD:password}
+
+server:
+  port: ${SERVER_PORT:8080}

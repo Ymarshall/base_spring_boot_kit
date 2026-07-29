@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: referenceapp-postgres
+    environment:
+      POSTGRES_DB: referenceapp
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - referenceapp_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d referenceapp"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  referenceapp_pgdata:
